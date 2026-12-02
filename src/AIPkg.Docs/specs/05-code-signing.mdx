@@ -8,7 +8,7 @@ icon: "shield"
 This document is the normative specification for `.aipkg` package signing. It defines the signing algorithm, signature file format, verification procedure, and trust anchor model.
 
 <Info>
-  **Current Status:** The `.signature.p7s` path is reserved in all `.aipkg` archives (see [Package Format](01-aipkg-format)). At MVP, unsigned packages are accepted with a warning. Signature enforcement for verified publishers is a post-MVP requirement.
+  **Current Status:** The `.signature.p7s` path is reserved in all `.aipkg` archives (see [Package Format](/specs/01-aipkg-format)). At MVP, unsigned packages are accepted with a warning. Signature enforcement for verified publishers is a post-MVP requirement.
 </Info>
 
 ---
@@ -136,7 +136,7 @@ The `aipkg sign` command is reserved for a post-MVP release. It will:
 3. Embed the RFC 3161 timestamp
 4. Write `.signature.p7s` into the archive
 
-See [SDK Interface](10-sdk-interface) for the planned command syntax.
+See [SDK Interface](/specs/10-sdk-interface) for the planned command syntax.
 
 ---
 

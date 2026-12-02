@@ -15,19 +15,19 @@ This specification suite is addressed to **third-party implementers**: tool auth
 ### Package Identity
 
 <CardGroup cols={2}>
-  <Card title="01 · Package Format" icon="box-archive" href="01-aipkg-format">
+  <Card title="01 · Package Format" icon="box-archive" href="/specs/01-aipkg-format">
     `.aipkg` archive format, manifest naming, directory layout, conflict resolution, size limits.
   </Card>
-  <Card title="02 · Package Naming" icon="tag" href="02-package-naming">
+  <Card title="02 · Package Naming" icon="tag" href="/specs/02-package-naming">
     ID syntax rules, forbidden patterns, reserved IDs, publisher scoping conventions.
   </Card>
-  <Card title="03 · Versioning" icon="git-branch" href="03-versioning">
+  <Card title="03 · Versioning" icon="git-branch" href="/specs/03-versioning">
     SemVer 2.0.0 compliance, pre-release, normalization, dependency ranges, immutability.
   </Card>
-  <Card title="04 · Prefix Reservations" icon="shield-check" href="04-prefix-reservations">
+  <Card title="04 · Prefix Reservations" icon="shield-check" href="/specs/04-prefix-reservations">
     Exclusive prefix ownership for verified publishers, badge display, transfer policy.
   </Card>
-  <Card title="05 · Code Signing" icon="shield" href="05-code-signing">
+  <Card title="05 · Code Signing" icon="shield" href="/specs/05-code-signing">
     Signing algorithm, PKCS#7/CMS format, trust anchors, verification procedure, timestamping.
   </Card>
 </CardGroup>
@@ -35,10 +35,10 @@ This specification suite is addressed to **third-party implementers**: tool auth
 ### Platform Targeting
 
 <CardGroup cols={2}>
-  <Card title="06 · Platform Targeting" icon="sitemap" href="06-platform-targeting">
+  <Card title="06 · Platform Targeting" icon="sitemap" href="/specs/06-platform-targeting">
     AI Platform Moniker (APM) system, canonical table, fallback graph, compatibility rules.
   </Card>
-  <Card title="07 · Platform Versioning" icon="git-merge" href="07-platform-versioning">
+  <Card title="07 · Platform Versioning" icon="git-merge" href="/specs/07-platform-versioning">
     Versioned APM monikers, breaking change policy, fallback behavior, publisher guidance.
   </Card>
 </CardGroup>
@@ -46,7 +46,7 @@ This specification suite is addressed to **third-party implementers**: tool auth
 ### Package Content
 
 <CardGroup cols={1}>
-  <Card title="08 · Metadata Schema" icon="file-code" href="08-metadata-schema">
+  <Card title="08 · Metadata Schema" icon="file-code" href="/specs/08-metadata-schema">
     Full `.aispec` JSON Schema, field reference, capability and permission enums, examples.
   </Card>
 </CardGroup>
@@ -54,13 +54,13 @@ This specification suite is addressed to **third-party implementers**: tool auth
 ### Registry Protocol
 
 <CardGroup cols={3}>
-  <Card title="09 · Registry API" icon="server" href="09-registry-api">
+  <Card title="09 · Registry API" icon="server" href="/specs/09-registry-api">
     All registry endpoints — service index, registration, search, push, platform list.
   </Card>
-  <Card title="10 · SDK Interface" icon="terminal" href="10-sdk-interface">
+  <Card title="10 · SDK Interface" icon="terminal" href="/specs/10-sdk-interface">
     `AI•Pkg.Core` public API types, `aipkg` CLI command syntax, config file schemas.
   </Card>
-  <Card title="11 · Registry UI" icon="display" href="11-registry-ui">
+  <Card title="11 · Registry UI" icon="display" href="/specs/11-registry-ui">
     URL inventory, rendering requirements, performance targets, accessibility, SEO.
   </Card>
 </CardGroup>
@@ -68,7 +68,7 @@ This specification suite is addressed to **third-party implementers**: tool auth
 ### Security
 
 <CardGroup cols={1}>
-  <Card title="12 · Package Security" icon="shield-halved" href="12-security">
+  <Card title="12 · Package Security" icon="shield-halved" href="/specs/12-security">
     Multi-layer security model — static analysis, AV scanning, AI-powered prompt injection detection, signature enforcement, immutability guarantees, and incident response.
   </Card>
 </CardGroup>
@@ -107,13 +107,13 @@ AI•Pkg maps directly onto the NuGet conceptual model:
 
 A complete spec suite must allow:
 
-- [ ] Someone to implement a `.aipkg` parser from spec alone (→ [spec 01](01-aipkg-format))
-- [ ] Someone to implement package ID validation (→ [spec 02](02-package-naming))
-- [ ] Someone to implement version parsing and range resolution (→ [spec 03](03-versioning))
-- [ ] Someone to implement APM resolution and install path logic (→ [spec 06](06-platform-targeting))
-- [ ] Someone to handle platform evolution correctly (→ [spec 07](07-platform-versioning))
-- [ ] Someone to write a JSON Schema validator for `.aispec` (→ [spec 08](08-metadata-schema))
-- [ ] Someone to implement every registry endpoint with correct request/response shapes (→ [spec 09](09-registry-api))
-- [ ] Someone to implement `AI•Pkg.Core` public API (→ [spec 10](10-sdk-interface))
-- [ ] Someone to build a compatible registry web UI (→ [spec 11](11-registry-ui))
-- [ ] Someone to implement the full security scanning pipeline (→ [spec 12](12-security))
+- [ ] Someone to implement a `.aipkg` parser from spec alone (→ [spec 01](/specs/01-aipkg-format))
+- [ ] Someone to implement package ID validation (→ [spec 02](/specs/02-package-naming))
+- [ ] Someone to implement version parsing and range resolution (→ [spec 03](/specs/03-versioning))
+- [ ] Someone to implement APM resolution and install path logic (→ [spec 06](/specs/06-platform-targeting))
+- [ ] Someone to handle platform evolution correctly (→ [spec 07](/specs/07-platform-versioning))
+- [ ] Someone to write a JSON Schema validator for `.aispec` (→ [spec 08](/specs/08-metadata-schema))
+- [ ] Someone to implement every registry endpoint with correct request/response shapes (→ [spec 09](/specs/09-registry-api))
+- [ ] Someone to implement `AI•Pkg.Core` public API (→ [spec 10](/specs/10-sdk-interface))
+- [ ] Someone to build a compatible registry web UI (→ [spec 11](/specs/11-registry-ui))
+- [ ] Someone to implement the full security scanning pipeline (→ [spec 12](/specs/12-security))
