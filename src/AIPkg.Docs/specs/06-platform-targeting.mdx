@@ -31,10 +31,10 @@ ai-{platform}-{variant}
 |---------|--------------|--------|--------------|------------|
 | `ai` | All AI Platforms | — | _(root fallback only)_ | Stable |
 | `claude` | Claude (all) | `ai` | _(parent group only)_ | Stable |
-| `claude-code` | Claude Code | `claude` | `.claude/` | See [Platform Versioning](07-platform-versioning) |
-| `claude-desktop` | Claude Desktop | `claude` | See below | See [Platform Versioning](07-platform-versioning) |
+| `claude-code` | Claude Code | `claude` | `.claude/` | See [Platform Versioning](/specs/07-platform-versioning) |
+| `claude-desktop` | Claude Desktop | `claude` | See below | See [Platform Versioning](/specs/07-platform-versioning) |
 | `copilot` | GitHub Copilot (all) | `ai` | _(parent group only)_ | Stable |
-| `copilot-vscode` | Copilot in VS Code | `copilot` | `.github/` | See [Platform Versioning](07-platform-versioning) |
+| `copilot-vscode` | Copilot in VS Code | `copilot` | `.github/` | See [Platform Versioning](/specs/07-platform-versioning) |
 | `copilot-github` | Copilot on GitHub.com | `copilot` | `.github/` | Stable |
 | `cursor` | Cursor | `ai` | `.cursor/` | Stable |
 | `windsurf` | Windsurf | `ai` | `.windsurf/` | Stable |
@@ -105,7 +105,7 @@ A package is compatible with a target APM if any of the following are true:
 3. The package's `targets` array is **empty or contains only `ai`** (universal package).
 
 <Note>
-  Compatibility checking is performed by `PlatformCompatibilityService` in `AI•Pkg.Core`. See [SDK Interface](10-sdk-interface) for the API surface.
+  Compatibility checking is performed by `PlatformCompatibilityService` in `AI•Pkg.Core`. See [SDK Interface](/specs/10-sdk-interface) for the API surface.
 </Note>
 
 ---
@@ -169,7 +169,7 @@ The server expands `claude-code` to `[claude-code, claude]` using the fallback g
 | Any other moniker | Provisional until canonical registration |
 
 <Note>
-  Stable monikers will not be removed or renamed. If a platform is discontinued, its moniker is deprecated (marked in the registry) but not deleted. For how platforms evolve over time and how breaking changes in host platforms are handled, see [Platform Versioning](07-platform-versioning).
+  Stable monikers will not be removed or renamed. If a platform is discontinued, its moniker is deprecated (marked in the registry) but not deleted. For how platforms evolve over time and how breaking changes in host platforms are handled, see [Platform Versioning](/specs/07-platform-versioning).
 </Note>
 
 ---
